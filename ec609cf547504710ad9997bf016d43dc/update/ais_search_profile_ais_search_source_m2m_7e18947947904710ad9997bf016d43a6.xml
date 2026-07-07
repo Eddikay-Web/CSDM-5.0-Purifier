@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="purifier-command-center Search Profile">9d18d07976904710ebfb82ea655be6c9</profile>
+        <search_source display_value="Purifier Issue">3a18947947904710ad9997bf016d43a0</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-17 11:42:41</sys_created_on>
+        <sys_id>7e18947947904710ad9997bf016d43a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>purifier-command-center Search Profile.Purifier Issue</sys_name>
+        <sys_package display_value="CSDM 5.0 Purifier" source="x_1848385_csdm_5_0">ec609cf547504710ad9997bf016d43dc</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CSDM 5.0 Purifier">ec609cf547504710ad9997bf016d43dc</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_7e18947947904710ad9997bf016d43a6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-17 11:42:41</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+</record_update>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1848385_csdm_5_0_holding_pen</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_1848385_csdm_5_0_holding_pen">status=new^EQ<item display_value="New" endquery="false" field="status" goto="false" newquery="false" operator="=" or="false" value="new"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Prevent Duplicate Issues</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	// 1. Look for another record in this table with the same Target CI
+	var dupCheck = new GlideRecord('x_1848385_csdm_5_0_purifier_issue'); // Double check your table name!
+	dupCheck.addQuery('target_ci', current.u_target_ci);
+	dupCheck.addQuery('status', 'New');
+	dupCheck.query();
+
+	// 2. If a match is found, stop the "Insert" and show a message
+	if (dupCheck.next()) {
+		gs.addInfoMessage('Prevented duplicate issue for: ' + current.u_target_ci.getDisplayValue());
+		current.setAbortAction(true);
+	}
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-17 12:34:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>62d26cf147144710ad9997bf016d4368</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Prevent Duplicate Issues</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="CSDM 5.0 Purifier" source="x_1848385_csdm_5_0">ec609cf547504710ad9997bf016d43dc</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CSDM 5.0 Purifier">ec609cf547504710ad9997bf016d43dc</sys_scope>
+        <sys_update_name>sys_script_62d26cf147144710ad9997bf016d4368</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-17 12:34:14</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=62d26cf147144710ad9997bf016d4368"/>
+</record_update>
