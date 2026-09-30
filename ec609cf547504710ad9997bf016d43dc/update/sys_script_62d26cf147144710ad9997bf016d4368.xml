@@ -31,15 +31,19 @@
         <role_conditions/>
         <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
 
-	// 1. Look for another record in this table with the same Target CI
-	var dupCheck = new GlideRecord('x_1848385_csdm_5_0_purifier_issue'); // Double check your table name!
-	dupCheck.addQuery('target_ci', current.u_target_ci);
-	dupCheck.addQuery('status', 'New');
-	dupCheck.query();
+	// Block a second open issue for the same Target CI.
+	if (current.target_ci.nil())
+		return;
 
-	// 2. If a match is found, stop the "Insert" and show a message
-	if (dupCheck.next()) {
-		gs.addInfoMessage('Prevented duplicate issue for: ' + current.u_target_ci.getDisplayValue());
+	var dup = new GlideRecord(current.getTableName()); // x_1848385_csdm_5_0_holding_pen
+	dup.addQuery('target_ci', current.getValue('target_ci'));
+	dup.addQuery('status', 'IN', 'new,revived'); // still-open issues; 'fixed' does not block
+	dup.setLimit(1);
+	dup.query();
+
+	if (dup.next()) {
+		gs.addInfoMessage('Prevented duplicate issue for: ' + current.target_ci.getDisplayValue() +
+			' (already open as ' + dup.getValue('number') + ')');
 		current.setAbortAction(true);
 	}
 
