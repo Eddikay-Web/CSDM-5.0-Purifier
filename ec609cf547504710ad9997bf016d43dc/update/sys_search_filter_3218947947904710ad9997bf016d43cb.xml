@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Purifier Issue">3a18947947904710ad9997bf016d43a0</ais_search_source>
+        <label>Purifier Issue</label>
+        <name>Purifier Issue</name>
+        <order>100</order>
+        <search_context_config display_value="Purifier Command Center AI Search Configuration">d518d079bc904710ab28b7b76662ddc0</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-17 11:42:41</sys_created_on>
+        <sys_id>3218947947904710ad9997bf016d43cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Purifier Issue</sys_name>
+        <sys_package display_value="CSDM 5.0 Purifier" source="x_1848385_csdm_5_0">ec609cf547504710ad9997bf016d43dc</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CSDM 5.0 Purifier">ec609cf547504710ad9997bf016d43dc</sys_scope>
+        <sys_update_name>sys_search_filter_3218947947904710ad9997bf016d43cb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-17 11:42:41</sys_updated_on>
+    </sys_search_filter>
+</record_update>

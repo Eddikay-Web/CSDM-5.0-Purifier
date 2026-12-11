@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_field_attribute">
+    <ais_datasource_field_attribute action="INSERT_OR_UPDATE">
+        <attribute display_value="map_to">f734a634c7320010d1cfd9795cc26094</attribute>
+        <datasource display_value="Purifier Issue Table">3a18947947904710ad9997bf016d437f</datasource>
+        <field>sys_updated_on</field>
+        <source>x_1848385_csdm_5_0_holding_pen</source>
+        <sys_class_name>ais_datasource_field_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-17 11:42:41</sys_created_on>
+        <sys_id>fa18947947904710ad9997bf016d43e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1848385_csdm_5_0_holding_pen.sys_updated_on</sys_name>
+        <sys_package display_value="CSDM 5.0 Purifier" source="x_1848385_csdm_5_0">ec609cf547504710ad9997bf016d43dc</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CSDM 5.0 Purifier">ec609cf547504710ad9997bf016d43dc</sys_scope>
+        <sys_update_name>ais_datasource_field_attribute_fa18947947904710ad9997bf016d43e1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-17 11:42:41</sys_updated_on>
+        <value>sort_by_date</value>
+    </ais_datasource_field_attribute>
+</record_update>

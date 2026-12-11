@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_form_action_layout_item">
+    <sys_ux_form_action_layout_item action="INSERT_OR_UPDATE">
+        <action display_value="Quick Purify">45a0fcf147944710ad9997bf016d439c</action>
+        <active>true</active>
+        <animate_icon>false</animate_icon>
+        <color>secondary</color>
+        <description/>
+        <icon/>
+        <item_type>action</item_type>
+        <label>Quick Purify</label>
+        <layout_group/>
+        <name>Quick Purify</name>
+        <order>100</order>
+        <overflow>true</overflow>
+        <sys_class_name>sys_ux_form_action_layout_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-17 13:29:53</sys_created_on>
+        <sys_id>c9a034b547944710ad9997bf016d435d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Quick Purify</sys_name>
+        <sys_package display_value="CSDM 5.0 Purifier" source="x_1848385_csdm_5_0">ec609cf547504710ad9997bf016d43dc</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CSDM 5.0 Purifier">ec609cf547504710ad9997bf016d43dc</sys_scope>
+        <sys_update_name>sys_ux_form_action_layout_item_c9a034b547944710ad9997bf016d435d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-17 13:29:53</sys_updated_on>
+        <table>x_1848385_csdm_5_0_holding_pen</table>
+    </sys_ux_form_action_layout_item>
+</record_update>

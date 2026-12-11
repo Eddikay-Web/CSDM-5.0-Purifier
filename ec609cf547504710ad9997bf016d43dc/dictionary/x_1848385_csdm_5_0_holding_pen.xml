@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="cf225cf947504710ad9997bf016d431d" label="Purifier Issue" max_length="40" name="x_1848385_csdm_5_0_holding_pen" text_index="true" type="collection">
+        <element label="Corrective Parent" max_length="32" name="corrective_parent" reference="cmdb_ci_service" type="reference"/>
+        <element dependent="assignment_group" dependent_on_field="assignment_group" label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference" use_dependent_field="true"/>
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+                <element inactive_on_update="false" label="Revived" sequence="1" value="revived"/>
+                <element inactive_on_update="false" label="Fixed" sequence="2" value="fixed"/>
+            </choice>
+        </element>
+        <element label="Assignment group:" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <element label="Confidence Score" max_length="40" name="confidence_score" type="integer"/>
+        <element label="Audit Trail" max_length="40" name="audit_trail" type="journal_input"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Target CI" max_length="32" name="target_ci" reference="cmdb_ci" type="reference"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="assignment_group"/>
+        </index>
+        <index name="index3">
+            <element name="corrective_parent"/>
+        </index>
+        <index name="index4">
+            <element name="target_ci"/>
+        </index>
+    </element>
+</database>
